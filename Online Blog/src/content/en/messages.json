@@ -1,0 +1,189 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "journal": "Journal",
+    "contact": "Contact"
+  },
+  "heroEyebrow": "Gospel singer · Worshipper · Singer-songwriter",
+  "heroTitle": "A voice devoted to the glory of Jesus Christ.",
+  "heroText": "Songs, testimonies and moments of faith to lift up the name of Jesus and encourage hearts.",
+  "discover": "Discover her world",
+  "latest": "Explore the articles",
+  "scroll": "Scroll to discover",
+  "signature": "May every note tell of His faithfulness.",
+  "aboutEyebrow": "Her story",
+  "aboutTitle": "A calling shaped by gratitude.",
+  "aboutText": "For Joyce Akré, music is much more than an art: it expresses her personal walk with God, nurtured by prayer, family and the goodness of the Lord.",
+  "readStory": "Read story",
+  "featuredEyebrow": "Featured",
+  "featuredTitle": "Words that build faith. Songs that draw us closer.",
+  "allArticles": "All articles",
+  "categoriesEyebrow": "Explore by theme",
+  "categoriesTitle": "A space to nurture your faith.",
+  "recentEyebrow": "The journal",
+  "recentTitle": "The latest stories",
+  "seeAll": "View the journal",
+  "newsletterEyebrow": "Stay connected",
+  "newsletterTitle": "A note of hope in your inbox.",
+  "newsletterText": "Receive new articles, music updates and news about Joyce Akré's upcoming appearances.",
+  "emailPlaceholder": "Your email address",
+  "subscribe": "Subscribe",
+  "newsletterLegal": "Your address will only be used to send you news from Joyce Akré.",
+  "footerLine": "Singing to lift up the name of the Lord.",
+  "rights": "All rights reserved.",
+  "read": "Read article",
+  "minRead": "min read",
+  "published": "Published on",
+  "category": "Category",
+  "backJournal": "Back to journal",
+  "meditation": "Biblical reflection",
+  "reflection": "Takeaway",
+  "share": "Share this article",
+  "aboutPageTitle": "One voice, one faith, one mission.",
+  "aboutLead": "A gospel singer, worshipper and singer-songwriter based in Côte d'Ivoire, Joyce Akré puts her voice and musical sensitivity at the service of the Gospel.",
+  "visionTitle": "Her vision",
+  "visionQuote": "To sing only to lift up the name of the Lord, encourage weary souls and remind everyone that the grace of Jesus Christ remains our surest hope.",
+  "contactEyebrow": "Write to Joyce Akré",
+  "contactTitle": "A note, a testimony, an invitation?",
+  "contactText": "For an invitation, a collaboration or a simple message of encouragement, please use the official contact details configured on this website.",
+  "contactName": "Your name",
+  "contactEmail": "Your email",
+  "contactMessage": "Your message",
+  "send": "Send message",
+  "contactSetup": "The contact form must be connected to an email address in the environment variables before going live.",
+  "noResults": "No articles match this category.",
+  "all": "All",
+  "formSuccess": "Thank you! Your request has been received.",
+  "formError": "This service has not been configured yet. Please try again later.",
+  "categoryLabels": [
+    "Worship & Covers",
+    "Praise & Testimony",
+    "Official Videos",
+    "Events & Ministry",
+    "Prayer & Worship",
+    "Praise Archives"
+  ],
+  "writeCta": "Say hello",
+  "homeCategories": [
+    {
+      "name": "Worship",
+      "count": "02",
+      "icon": "✧",
+      "desc": "Songs to find stillness."
+    },
+    {
+      "name": "Testimonies",
+      "count": "01",
+      "icon": "♡",
+      "desc": "Faith told through music."
+    },
+    {
+      "name": "Ministry",
+      "count": "01",
+      "icon": "◌",
+      "desc": "Milestones along the journey."
+    }
+  ],
+  "homeCategoryDescription": "Every season carries its own message. Take a moment to explore the themes that speak to you.",
+  "homeStoryCount": "Stories to discover",
+  "homeGratitude": "Gratitude",
+  "articleCoverLabel": "Faith in music",
+  "about": {
+    "photoAlt": "Artwork of Joyce Akré",
+    "locationCaption": "Côte d’Ivoire · Worship ministry",
+    "callingEyebrow": "A calling born from gratitude",
+    "callingTitle": "Music as an expression of a walk with God.",
+    "callingParagraphs": [
+      "For Joyce Akré, music is not simply an art form; it is an expression of her personal walk with God. Passionate about praise and worship, she draws inspiration from her life experiences, times of prayer and the goodness of the Lord in her life.",
+      "This spirit of gratitude finds expression in her maxi-single “My Gratitude”, presented during an official dedication at Mission Le Salut en Christ (MISAC). Through this foundational project, she bears witness to God’s faithfulness: lifting up, protecting and restoring."
+    ],
+    "values": [
+      {
+        "title": "Authenticity",
+        "text": "A faith lived every day."
+      },
+      {
+        "title": "Worship",
+        "text": "A voice in service of the Gospel."
+      }
+    ],
+    "ministryEyebrow": "A ministry rooted in home and church",
+    "ministryTitle": "From private prayer to worship with the Church.",
+    "ministryParagraphs": [
+      "The strength of Joyce Akré’s ministry lies in its authenticity and spiritual roots. Some of her songs are born in the intimacy of family prayer—as reflected in “He Watches Over Me, Jesus the Savior”, shared alongside her husband—before being offered to the body of Christ for the encouragement of all.",
+      "Whether at worship concerts, on gospel programmes such as Hit Gospel on TéléFontaine, or within the local congregation, she seeks to create an atmosphere where everyone can lay down their burdens and experience God’s peace."
+    ],
+    "bottomEyebrow": "Continue exploring",
+    "bottomTitle": "Step into her musical world.",
+    "bottomButton": "Read the journal"
+  },
+  "blog": {
+    "eyebrow": "The journal",
+    "title": "Stories of faith, through every season.",
+    "description": "Explore the news, testimonies and worship moments that shape Joyce Akré’s journey.",
+    "searchLabel": "Search",
+    "searchPlaceholder": "Search articles",
+    "noResults": "No articles match this category.",
+    "watermark": "Journal"
+  },
+  "contact": {
+    "topLine": "Let’s connect",
+    "asideText": "Every message is an opportunity to share, encourage and build meaningful connections.",
+    "messageLabel": "Message",
+    "messageHint": "Use the form alongside.",
+    "locationLabel": "Based in",
+    "invitationLabel": "Invitations & collaborations",
+    "invitationHint": "Concerts, events, media.",
+    "formHeading": "Your message",
+    "connectHeadline": "Meaningful connections begin with a hello.",
+    "formDescription": "For an invitation, a collaboration or a simple message of encouragement, please use the official contact details configured on this website.",
+    "heroLine": "Meaningful connections",
+    "heroAccent": "begin with a hello.",
+    "watermark": "Write"
+  },
+  "footer": {
+    "faithLine": "Faith · Music · Hope",
+    "explore": "Explore",
+    "follow": "Follow",
+    "linksPending": "Official links will be added here.",
+    "linkPendingTitle": "Official link to configure",
+    "bottomLine": "Made with faith and care."
+  },
+  "article": {
+    "sidebarNote": "Faith · Praise · Hope",
+    "relatedEyebrow": "You may also enjoy",
+    "relatedTitle": "More stories to explore.",
+    "contactLink": "Get in touch",
+    "copied": "Link copied",
+    "coverAlt": "Joyce Akré music cover"
+  },
+  "accessibility": {
+    "navigation": "Main navigation",
+    "navigationMobile": "Mobile navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "home": "Joyce Akré — Home",
+    "switchLanguage": "Switch to French"
+  },
+  "heroImageChip": "A life of worship",
+  "brandDescriptor": "OFFICIAL JOURNAL",
+  "homeMonogramCaption": "EST. IN FAITH",
+  "homeDecorationWords": [
+    "Grace",
+    "is",
+    "enough"
+  ],
+  "dateLocale": "en-GB",
+  "api": {
+    "invalidContact": "Please check the form fields and try again.",
+    "contactNotConfigured": "The contact form is not configured yet. Please try again later.",
+    "contactSendFailed": "Your message could not be sent. Please try again later.",
+    "contactSent": "Your message has been sent. Thank you!",
+    "invalidRequest": "Invalid request.",
+    "invalidEmail": "Please provide a valid email address.",
+    "newsletterNotConfigured": "Newsletter signup is not configured yet. Please try again later.",
+    "newsletterSaveFailed": "We could not save your subscription. Please try again later.",
+    "newsletterSubscribed": "Thank you for subscribing!"
+  }
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "paradis",
+    "date": "2025-06-21",
+    "readTime": 3,
+    "visual": "sunset",
+    "featured": true
+  },
+  {
+    "id": "man-hou-jesus",
+    "date": "2022-09-11",
+    "readTime": 3,
+    "visual": "gold",
+    "featured": true
+  },
+  {
+    "id": "tu-m-as-aime",
+    "date": "2022-08-20",
+    "readTime": 3,
+    "visual": "ocean",
+    "featured": true
+  },
+  {
+    "id": "ma-reconnaissance",
+    "date": "2022-08-10",
+    "readTime": 3,
+    "visual": "lavender",
+    "featured": false
+  },
+  {
+    "id": "ancien-des-jours",
+    "date": "2022-04-11",
+    "readTime": 3,
+    "visual": "dusk",
+    "featured": false
+  },
+  {
+    "id": "il-veille-sur-moi",
+    "date": "2022-04-01",
+    "readTime": 3,
+    "visual": "rose",
+    "featured": false
+  },
+  {
+    "id": "beni-soit-le-dieu-israel",
+    "date": "2021-11-29",
+    "readTime": 3,
+    "visual": "night",
+    "featured": false
+  }
+]
